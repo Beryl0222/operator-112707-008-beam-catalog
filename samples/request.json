@@ -1,0 +1,239 @@
+{
+  "budget": 16384,
+  "scale": {
+    "budget": 65536,
+    "slots": 32,
+    "seed": 841,
+    "class_mod": 307,
+    "category_mod": 3,
+    "candidate_slot_offsets": [
+      0,
+      3,
+      13
+    ]
+  },
+  "season": {
+    "batches": [
+      "A",
+      "B",
+      "C"
+    ],
+    "slots": [
+      "t1",
+      "t2",
+      "t3",
+      "t4",
+      "t5"
+    ],
+    "category_min": {
+      "crystal": 1,
+      "powder": 1,
+      "film": 1
+    },
+    "pick": 4,
+    "mutual_exclusion": [
+      [
+        "g3",
+        "g5"
+      ]
+    ],
+    "temperature": 0.7,
+    "seed": 591
+  },
+  "candidates": [
+    [
+      "a",
+      "g0",
+      "crystal",
+      [
+        "t2"
+      ],
+      true
+    ],
+    [
+      "b",
+      "g0",
+      "crystal",
+      [
+        "t1"
+      ],
+      true
+    ],
+    [
+      "c",
+      "g1",
+      "powder",
+      [
+        "t2"
+      ],
+      true
+    ],
+    [
+      "d",
+      "g2",
+      "film",
+      [
+        "t3"
+      ],
+      true
+    ],
+    [
+      "e",
+      "g3",
+      "film",
+      [
+        "t3",
+        "t4"
+      ],
+      true
+    ],
+    [
+      "f",
+      "g4",
+      "powder",
+      [
+        "t4"
+      ],
+      true
+    ],
+    [
+      "g",
+      "g5",
+      "crystal",
+      [
+        "t5",
+        "t4"
+      ],
+      true
+    ],
+    [
+      "h",
+      "g6",
+      "powder",
+      [
+        "t3",
+        "t4"
+      ],
+      true
+    ],
+    [
+      "i",
+      "g7",
+      "film",
+      [
+        "t4"
+      ],
+      true
+    ],
+    [
+      "j",
+      "g8",
+      "powder",
+      [
+        "t5"
+      ],
+      false
+    ],
+    [
+      "k",
+      "g9",
+      "film",
+      [
+        "t1"
+      ],
+      false
+    ],
+    [
+      "l",
+      "g2",
+      "film",
+      [
+        "t1"
+      ],
+      true
+    ],
+    [
+      "m",
+      "g10",
+      "film",
+      [
+        "t1",
+        "t4"
+      ],
+      true
+    ],
+    [
+      "n",
+      "g1",
+      "powder",
+      [
+        "t4"
+      ],
+      true
+    ]
+  ],
+  "chunks": {
+    "A": [
+      0,
+      3,
+      4,
+      9,
+      11
+    ],
+    "B": [
+      1,
+      2,
+      6,
+      8,
+      13
+    ],
+    "C": [
+      5,
+      7,
+      10,
+      12
+    ]
+  },
+  "events": [
+    {
+      "op": "chunk",
+      "id": "A"
+    },
+    {
+      "op": "preview",
+      "request": "incomplete"
+    },
+    {
+      "op": "chunk",
+      "id": "C"
+    },
+    {
+      "op": "chunk",
+      "id": "B"
+    },
+    {
+      "op": "chunk",
+      "id": "A"
+    },
+    {
+      "op": "preview",
+      "request": "p1"
+    },
+    {
+      "op": "slot_reserve_external",
+      "slot": "t3"
+    },
+    {
+      "op": "confirm",
+      "preview": "p1"
+    },
+    {
+      "op": "preview",
+      "request": "p2"
+    },
+    {
+      "op": "confirm",
+      "preview": "p2"
+    }
+  ]
+}

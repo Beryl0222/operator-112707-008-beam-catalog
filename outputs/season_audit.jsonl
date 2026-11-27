@@ -1,0 +1,60 @@
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}
+{"fact": "external_occupation", "slot": "t3", "slot_version": "67ebdfde36066304", "seq": 0}
+{"fact": "reservation", "request_id": "p2", "cid": "b", "class": "g0", "category": "crystal", "slot": "t1", "score": 7.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 1}
+{"fact": "reservation", "request_id": "p2", "cid": "c", "class": "g1", "category": "powder", "slot": "t2", "score": 6.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 2}
+{"fact": "reservation", "request_id": "p2", "cid": "g", "class": "g5", "category": "crystal", "slot": "t5", "score": 4.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 3}
+{"fact": "reservation", "request_id": "p2", "cid": "i", "class": "g7", "category": "film", "slot": "t4", "score": 3.0, "candidate_version": "9a7e781b3a439eb0", "slot_version": "67ebdfde36066304", "mode": "topk", "seq": 4}

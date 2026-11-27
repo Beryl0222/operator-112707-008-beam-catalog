@@ -1,5 +1,9 @@
 """核对演练输入的交换格式、张量关系和访问方式。"""
+import sys
 import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import numpy as np
 from inspect_materials import read_materials

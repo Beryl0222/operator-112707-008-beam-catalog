@@ -1,0 +1,691 @@
+{
+  "previews": {
+    "incomplete": {
+      "request_id": "incomplete",
+      "state": "incomplete",
+      "selections": [],
+      "conflicts": [
+        {
+          "kind": "incomplete",
+          "detail": "批次未齐：缺失 ['B', 'C']，预览仅供参考、不能预留",
+          "cids": [],
+          "slots": [],
+          "classes": []
+        }
+      ],
+      "remaining_capacity": {
+        "t1": [],
+        "t2": [],
+        "t3": [],
+        "t4": [],
+        "t5": []
+      },
+      "class_representatives": {},
+      "blocked_leaders": [],
+      "candidate_version": "2ca52b4ec7c9d606",
+      "slot_version": "8feb1021799f6068",
+      "missing_batches": [
+        "B",
+        "C"
+      ],
+      "sampling_trace": null,
+      "limit": 4
+    },
+    "p1": {
+      "request_id": "p1",
+      "state": "ok",
+      "selections": [
+        {
+          "cid": "a",
+          "cls": "g0",
+          "category": "crystal",
+          "slot": "t2",
+          "score": 9.0,
+          "representative": true
+        },
+        {
+          "cid": "d",
+          "cls": "g2",
+          "category": "film",
+          "slot": "t3",
+          "score": 7.0,
+          "representative": true
+        },
+        {
+          "cid": "n",
+          "cls": "g1",
+          "category": "powder",
+          "slot": "t4",
+          "score": 6.25,
+          "representative": true
+        },
+        {
+          "cid": "g",
+          "cls": "g5",
+          "category": "crystal",
+          "slot": "t5",
+          "score": 4.0,
+          "representative": true
+        }
+      ],
+      "conflicts": [],
+      "remaining_capacity": {
+        "t1": [
+          "b"
+        ],
+        "t2": [
+          "a",
+          "c"
+        ],
+        "t3": [
+          "d",
+          "e",
+          "h",
+          "l"
+        ],
+        "t4": [
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "m",
+          "n"
+        ],
+        "t5": [
+          "g"
+        ]
+      },
+      "class_representatives": {
+        "g0": "a",
+        "g1": "n",
+        "g10": "m",
+        "g2": "d",
+        "g3": "e",
+        "g4": "f",
+        "g5": "g",
+        "g6": "h",
+        "g7": "i"
+      },
+      "blocked_leaders": [],
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "8feb1021799f6068",
+      "missing_batches": [],
+      "sampling_trace": null,
+      "limit": 4
+    },
+    "p2": {
+      "request_id": "p2",
+      "state": "ok",
+      "selections": [
+        {
+          "cid": "b",
+          "cls": "g0",
+          "category": "crystal",
+          "slot": "t1",
+          "score": 7.0,
+          "representative": true
+        },
+        {
+          "cid": "c",
+          "cls": "g1",
+          "category": "powder",
+          "slot": "t2",
+          "score": 6.0,
+          "representative": true
+        },
+        {
+          "cid": "g",
+          "cls": "g5",
+          "category": "crystal",
+          "slot": "t5",
+          "score": 4.0,
+          "representative": true
+        },
+        {
+          "cid": "i",
+          "cls": "g7",
+          "category": "film",
+          "slot": "t4",
+          "score": 3.0,
+          "representative": true
+        }
+      ],
+      "conflicts": [],
+      "remaining_capacity": {
+        "t1": [
+          "b"
+        ],
+        "t2": [
+          "a",
+          "c"
+        ],
+        "t4": [
+          "g",
+          "i",
+          "m",
+          "n"
+        ],
+        "t5": [
+          "g"
+        ]
+      },
+      "class_representatives": {
+        "g0": "b",
+        "g1": "c",
+        "g10": "m",
+        "g5": "g",
+        "g7": "i"
+      },
+      "blocked_leaders": [
+        {
+          "class": "g0",
+          "leader": "a",
+          "leader_slots": [
+            "t2"
+          ],
+          "alternative": "b",
+          "alternative_slots": [
+            "t1"
+          ]
+        },
+        {
+          "class": "g1",
+          "leader": "n",
+          "leader_slots": [
+            "t4"
+          ],
+          "alternative": "c",
+          "alternative_slots": [
+            "t2"
+          ]
+        },
+        {
+          "class": "g2",
+          "leader": "d",
+          "leader_slots": [
+            "t3"
+          ],
+          "alternative": null
+        },
+        {
+          "class": "g3",
+          "leader": "e",
+          "leader_slots": [
+            "t3",
+            "t4"
+          ],
+          "alternative": null
+        },
+        {
+          "class": "g4",
+          "leader": "f",
+          "leader_slots": [
+            "t4"
+          ],
+          "alternative": null
+        },
+        {
+          "class": "g6",
+          "leader": "h",
+          "leader_slots": [
+            "t3",
+            "t4"
+          ],
+          "alternative": null
+        }
+      ],
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "missing_batches": [],
+      "sampling_trace": null,
+      "limit": 4
+    }
+  },
+  "confirms": {
+    "p1": {
+      "request_id": "p1",
+      "state": "infeasible",
+      "selections": [],
+      "conflicts": [
+        {
+          "kind": "reservation",
+          "detail": "槽位版本变化：预览基于 8feb1021799f6068，当前 67ebdfde36066304；被占槽 ['t3']，受影响候选 ['d']",
+          "cids": [
+            "d"
+          ],
+          "slots": [
+            "t3"
+          ],
+          "classes": []
+        }
+      ],
+      "remaining_capacity": {
+        "t1": [
+          "b"
+        ],
+        "t2": [
+          "a",
+          "c"
+        ],
+        "t4": [
+          "g",
+          "i",
+          "m",
+          "n"
+        ],
+        "t5": [
+          "g"
+        ]
+      },
+      "class_representatives": {
+        "g0": "b",
+        "g1": "c",
+        "g5": "g",
+        "g7": "i",
+        "g10": "m"
+      },
+      "blocked_leaders": [],
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "missing_batches": [],
+      "sampling_trace": null,
+      "limit": 0
+    },
+    "p2": {
+      "request_id": "p2",
+      "state": "ok",
+      "selections": [
+        {
+          "cid": "b",
+          "cls": "g0",
+          "category": "crystal",
+          "slot": "t1",
+          "score": 7.0,
+          "representative": true
+        },
+        {
+          "cid": "c",
+          "cls": "g1",
+          "category": "powder",
+          "slot": "t2",
+          "score": 6.0,
+          "representative": true
+        },
+        {
+          "cid": "g",
+          "cls": "g5",
+          "category": "crystal",
+          "slot": "t5",
+          "score": 4.0,
+          "representative": true
+        },
+        {
+          "cid": "i",
+          "cls": "g7",
+          "category": "film",
+          "slot": "t4",
+          "score": 3.0,
+          "representative": true
+        }
+      ],
+      "conflicts": [],
+      "remaining_capacity": {},
+      "class_representatives": {},
+      "blocked_leaders": [],
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "missing_batches": [],
+      "sampling_trace": null,
+      "limit": 4
+    }
+  },
+  "exploration": {
+    "request_id": "explore-1",
+    "state": "ok",
+    "selections": [
+      {
+        "cid": "a",
+        "cls": "g0",
+        "category": "crystal",
+        "slot": "t2",
+        "score": 9.0,
+        "representative": true
+      },
+      {
+        "cid": "d",
+        "cls": "g2",
+        "category": "film",
+        "slot": "t3",
+        "score": 7.0,
+        "representative": true
+      },
+      {
+        "cid": "n",
+        "cls": "g1",
+        "category": "powder",
+        "slot": "t4",
+        "score": 6.25,
+        "representative": true
+      },
+      {
+        "cid": "g",
+        "cls": "g5",
+        "category": "crystal",
+        "slot": "t5",
+        "score": 4.0,
+        "representative": true
+      }
+    ],
+    "conflicts": [],
+    "remaining_capacity": {
+      "t1": [
+        "b"
+      ],
+      "t2": [
+        "a",
+        "c"
+      ],
+      "t3": [
+        "d",
+        "e",
+        "h",
+        "l"
+      ],
+      "t4": [
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "m",
+        "n"
+      ],
+      "t5": [
+        "g"
+      ]
+    },
+    "class_representatives": {
+      "g0": "a",
+      "g1": "n",
+      "g10": "m",
+      "g2": "d",
+      "g3": "e",
+      "g4": "f",
+      "g5": "g",
+      "g6": "h",
+      "g7": "i"
+    },
+    "blocked_leaders": [],
+    "candidate_version": "9a7e781b3a439eb0",
+    "slot_version": "8feb1021799f6068",
+    "missing_batches": [],
+    "sampling_trace": {
+      "steps": [
+        {
+          "draw_index": 0,
+          "cid": "a",
+          "slot": "t2",
+          "temperature": 0.7,
+          "support": [
+            "a",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h",
+            "i",
+            "m",
+            "n"
+          ],
+          "probabilities": {
+            "a": 0.9236973518021355,
+            "d": 0.05305035832455842,
+            "e": 0.0030468210316650394,
+            "f": 0.0007301738180911272,
+            "g": 0.0007301738180911272,
+            "h": 0.00035745050267336717,
+            "i": 0.00017498691228818707,
+            "m": 4.1935794893610214e-05,
+            "n": 0.018170747995603576
+          },
+          "uniform": 0.3002403930320173,
+          "cumulative": [
+            [
+              "a",
+              0.0,
+              0.9236973518021355
+            ],
+            [
+              "d",
+              0.9236973518021355,
+              0.9767477101266939
+            ],
+            [
+              "e",
+              0.9767477101266939,
+              0.979794531158359
+            ],
+            [
+              "f",
+              0.979794531158359,
+              0.9805247049764502
+            ],
+            [
+              "g",
+              0.9805247049764502,
+              0.9812548787945413
+            ],
+            [
+              "h",
+              0.9812548787945413,
+              0.9816123292972146
+            ],
+            [
+              "i",
+              0.9816123292972146,
+              0.9817873162095029
+            ],
+            [
+              "m",
+              0.9817873162095029,
+              0.9818292520043965
+            ],
+            [
+              "n",
+              0.9818292520043965,
+              1.0
+            ]
+          ]
+        },
+        {
+          "draw_index": 1,
+          "cid": "d",
+          "slot": "t3",
+          "temperature": 0.7,
+          "support": [
+            "d",
+            "f",
+            "g",
+            "h",
+            "i",
+            "m",
+            "n"
+          ],
+          "probabilities": {
+            "d": 0.7241793639733292,
+            "f": 0.009967450322204986,
+            "g": 0.009967450322204986,
+            "h": 0.004879482172283716,
+            "i": 0.0023887098003983363,
+            "m": 0.0005724567794240891,
+            "n": 0.24804508663015473
+          },
+          "uniform": 0.3488867191418311,
+          "cumulative": [
+            [
+              "d",
+              0.0,
+              0.7241793639733292
+            ],
+            [
+              "f",
+              0.7241793639733292,
+              0.7341468142955342
+            ],
+            [
+              "g",
+              0.7341468142955342,
+              0.7441142646177392
+            ],
+            [
+              "h",
+              0.7441142646177392,
+              0.748993746790023
+            ],
+            [
+              "i",
+              0.748993746790023,
+              0.7513824565904212
+            ],
+            [
+              "m",
+              0.7513824565904212,
+              0.7519549133698453
+            ],
+            [
+              "n",
+              0.7519549133698453,
+              1.0
+            ]
+          ]
+        },
+        {
+          "draw_index": 2,
+          "cid": "n",
+          "slot": "t4",
+          "temperature": 0.7,
+          "support": [
+            "f",
+            "g",
+            "h",
+            "n"
+          ],
+          "probabilities": {
+            "f": 0.03652961116728475,
+            "g": 0.03652961116728475,
+            "h": 0.01788276647380278,
+            "n": 0.9090580111916277
+          },
+          "uniform": 0.18052823086234115,
+          "cumulative": [
+            [
+              "f",
+              0.0,
+              0.03652961116728475
+            ],
+            [
+              "g",
+              0.03652961116728475,
+              0.0730592223345695
+            ],
+            [
+              "h",
+              0.0730592223345695,
+              0.09094198880837229
+            ],
+            [
+              "n",
+              0.09094198880837229,
+              1.0
+            ]
+          ]
+        },
+        {
+          "draw_index": 3,
+          "cid": "g",
+          "slot": "t5",
+          "temperature": 0.7,
+          "support": [
+            "g"
+          ],
+          "probabilities": {
+            "g": 1.0
+          },
+          "uniform": 0.9297315882949163,
+          "cumulative": [
+            [
+              "g",
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "seed": 591,
+      "rng": "PCG64",
+      "temperature": 0.7
+    },
+    "limit": 4
+  },
+  "audit_tail": [
+    {
+      "fact": "external_occupation",
+      "slot": "t3",
+      "slot_version": "67ebdfde36066304",
+      "seq": 0
+    },
+    {
+      "fact": "reservation",
+      "request_id": "p2",
+      "cid": "b",
+      "class": "g0",
+      "category": "crystal",
+      "slot": "t1",
+      "score": 7.0,
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "mode": "topk",
+      "seq": 1
+    },
+    {
+      "fact": "reservation",
+      "request_id": "p2",
+      "cid": "c",
+      "class": "g1",
+      "category": "powder",
+      "slot": "t2",
+      "score": 6.0,
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "mode": "topk",
+      "seq": 2
+    },
+    {
+      "fact": "reservation",
+      "request_id": "p2",
+      "cid": "g",
+      "class": "g5",
+      "category": "crystal",
+      "slot": "t5",
+      "score": 4.0,
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "mode": "topk",
+      "seq": 3
+    },
+    {
+      "fact": "reservation",
+      "request_id": "p2",
+      "cid": "i",
+      "class": "g7",
+      "category": "film",
+      "slot": "t4",
+      "score": 3.0,
+      "candidate_version": "9a7e781b3a439eb0",
+      "slot_version": "67ebdfde36066304",
+      "mode": "topk",
+      "seq": 4
+    }
+  ]
+}
